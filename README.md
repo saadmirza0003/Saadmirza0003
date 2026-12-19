@@ -1,16 +1,14 @@
-## Hi there 👋
+Hi, I'm Saad Baig.
 
-<!--
-**saadmirza0003/Saadmirza0003** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer who also works as a medical coder, so most of what I write is for claims and billing work. I got tired of doing the same denial checks by hand every week, so I started scripting them.
 
-Here are some ideas to get you started:
+Right now I'm working on:
+- denial trend reports by payer and reason code
+- a modifier checker that catches the usual -25 / -50 mistakes before a claim goes out
+- AR aging summaries for multi-practice billing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Mostly Python and SQL. Some Excel macros I'm not proud of.
+
+All the data in my repos is made up. No real claims, ever.
+
+Email: saadmirza0003@gmail.com
